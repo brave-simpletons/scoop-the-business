@@ -1,5 +1,5 @@
 {
-    "version": "12.7.0",
+    "version": "12.7.1",
     "description": "A Git client which helps you track and manage changes to your code.",
     "homepage": "https://www.gitkraken.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://release.gitkraken.com/windows/gitkraken-12.7.0-full.nupkg",
-            "hash": "sha1:87ed624926b52ec44d230a91e8c5d6167399bfd4"
+            "url": "https://release.gitkraken.com/windows/gitkraken-12.7.1-full.nupkg",
+            "hash": "sha1:425bff1eb30531a5d79175c20c0edee539c46cf0"
         }
     },
     "extract_dir": "lib\\net45",
