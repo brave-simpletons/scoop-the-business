@@ -1,12 +1,12 @@
 {
-    "version": "3.22.1",
+    "version": "3.22.2",
     "description": "The package manager for Kubernetes",
     "homepage": "https://helm.sh",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://get.helm.sh/helm-v3.22.1-windows-amd64.zip",
-            "hash": "32ce9f4509b81782c9740898c43946e1f97c4d93ec5d10222c9b6eeec21ea043",
+            "url": "https://get.helm.sh/helm-v3.22.2-windows-amd64.zip",
+            "hash": "2e61fef33f1cf2ba7ec08e6d17b7863d5b1ce1a008bef8a5077237fedce1e33d",
             "extract_dir": "windows-amd64"
         }
     },
