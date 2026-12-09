@@ -1,16 +1,16 @@
 {
-    "version": "1.37.3",
+    "version": "1.37.4",
     "description": "Control the Kubernetes cluster manager.",
     "homepage": "https://kubernetes.io/docs/user-guide/kubectl-overview/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://dl.k8s.io/release/v1.37.3/kubernetes-client-windows-amd64.tar.gz",
-            "hash": "60b0bc96f94cb1d0cec763aa71dc14739f8e18bc5567dd2c49c064854b3673ae"
+            "url": "https://dl.k8s.io/release/v1.37.4/kubernetes-client-windows-amd64.tar.gz",
+            "hash": "9edd486e43ccbc68a853aa0df875ebff5385ed299653aa5862943d86239042f0"
         },
         "32bit": {
-            "url": "https://dl.k8s.io/release/v1.37.3/kubernetes-client-windows-386.tar.gz",
-            "hash": "5e3c8fc11ab29cafb2a35b76c7fc648aeb1a3c61db8b02e8d41147ed04458cca"
+            "url": "https://dl.k8s.io/release/v1.37.4/kubernetes-client-windows-386.tar.gz",
+            "hash": "433996e2eb0ba7502b1ed3d87aba553cd149f25fbba942f6a7373b13d287d2ff"
         }
     },
     "extract_dir": "kubernetes\\client",
