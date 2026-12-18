@@ -1,5 +1,5 @@
 {
-    "version": "2026.11.261430-latest",
+    "version": "2026.12.180832-latest",
     "description": "IDE for Kubernetes clusters",
     "homepage": "https://k8slens.dev",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://api.k8slens.dev/binaries/Lens%20Setup%202026.11.261430-latest.exe#/dl.7z",
-            "hash": "sha512:95d910b80355300ee1f957777c61292688d89e7e07fc56d06f2c6ebd43eb52b531de30b287d5f5983acb0f1a8d99efcab9c8a121feec34857e1681421188346a",
+            "url": "https://api.k8slens.dev/binaries/Lens%20Setup%202026.12.180832-latest.exe#/dl.7z",
+            "hash": "sha512:267f2f74fb9e543f1b7cba06a385bd2f7ab269ddc768c99afe7a675d633a113e146a1e8b61f3d2f4485f7e040e9b06b4b45b4ca4d0e18211823d88b5d7c2e1cc",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse"
