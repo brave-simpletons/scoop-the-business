@@ -1,5 +1,5 @@
 {
-    "version": "12.42.2",
+    "version": "12.42.3",
     "description": "Complete API development environment.",
     "homepage": "https://www.getpostman.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl.pstmn.io/download/12.42.2/Postman-x64-12.42.2-full.nupkg",
-            "hash": "sha1:8fb6804ad3d7fa174017e4b7e741d530870c78c3"
+            "url": "https://dl.pstmn.io/download/12.42.3/Postman-x64-12.42.3-full.nupkg",
+            "hash": "sha1:10b1450a57b40ba5b3201b13b09cd7168f239c68"
         }
     },
     "extract_dir": "lib\\net45",
